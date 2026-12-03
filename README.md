@@ -565,12 +565,15 @@ systemctl status docker
 `docker logs`, `docker logging`, `logs`
 
 </details>
+
 Ограничить лимит логов, чтобы логи контейнеров не сожрали всё доступное место
+
 ```shell
 sudo mkdir -p /etc/docker
 sudo nano /etc/docker/daemon.json
 ```
 Добавить в файл следующее содержимое
+
 ```json
 {
   "log-driver": "json-file",
